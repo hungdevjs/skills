@@ -1,22 +1,22 @@
 {
   "skills": {
     "clarify": {
-      "commit": "fd1dc46de7b35b1f08ec17e14001bebacbf6bc6a",
-      "computedHash": "e7b21e204840f9b28cb4f75fa4769d0128dbb9e631d7bf4c07e99fc904fd87e3",
+      "commit": "a69d4b079f7b08240a74fcfa2cac678ee015e906",
+      "computedHash": "ab3a3d87d80c45fa576c6589a1833329e936964c1f2462d7b70e21c263868058",
       "skillPath": "skills/clarify/SKILL.md",
       "source": "hungdevjs/skills",
       "sourceType": "github"
     },
     "implementation": {
-      "commit": "fd1dc46de7b35b1f08ec17e14001bebacbf6bc6a",
-      "computedHash": "a92f07dfbb6db1045c3d53f3130c1712b1efb99238c165c3a8453d8ddbf9f8ee",
+      "commit": "a69d4b079f7b08240a74fcfa2cac678ee015e906",
+      "computedHash": "6dcb89cd61b4fc872f8c0a4267ed8c5d937d46820fcf1e4dfa393a97e8aad372",
       "skillPath": "skills/implementation/SKILL.md",
       "source": "hungdevjs/skills",
       "sourceType": "github"
     },
     "understanding-check": {
-      "commit": "fd1dc46de7b35b1f08ec17e14001bebacbf6bc6a",
-      "computedHash": "458b2e5b5c6902119202b8f81f0e4dfd1f04a6488b0ba791cb30c5cd81619956",
+      "commit": "a69d4b079f7b08240a74fcfa2cac678ee015e906",
+      "computedHash": "3e812be37c05a6da87c861c1dfc23423a8258cd1f05c9c3fa53202d5d50b1452",
       "skillPath": "skills/understanding-check/SKILL.md",
       "source": "hungdevjs/skills",
       "sourceType": "github"
