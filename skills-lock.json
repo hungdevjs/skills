@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "clarify": {
+      "commit": "fd1dc46de7b35b1f08ec17e14001bebacbf6bc6a",
+      "computedHash": "e7b21e204840f9b28cb4f75fa4769d0128dbb9e631d7bf4c07e99fc904fd87e3",
+      "skillPath": "skills/clarify/SKILL.md",
+      "source": "hungdevjs/skills",
+      "sourceType": "github"
+    },
+    "implementation": {
+      "commit": "fd1dc46de7b35b1f08ec17e14001bebacbf6bc6a",
+      "computedHash": "a92f07dfbb6db1045c3d53f3130c1712b1efb99238c165c3a8453d8ddbf9f8ee",
+      "skillPath": "skills/implementation/SKILL.md",
+      "source": "hungdevjs/skills",
+      "sourceType": "github"
+    },
+    "understanding-check": {
+      "commit": "fd1dc46de7b35b1f08ec17e14001bebacbf6bc6a",
+      "computedHash": "458b2e5b5c6902119202b8f81f0e4dfd1f04a6488b0ba791cb30c5cd81619956",
+      "skillPath": "skills/understanding-check/SKILL.md",
+      "source": "hungdevjs/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
