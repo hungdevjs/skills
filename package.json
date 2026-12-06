@@ -1,0 +1,9 @@
+{
+  "name": "skills",
+  "version": "1.0.0",
+  "description": "agent skills for the entire software development lifecycle, distilled from my building and shipping exp",
+  "repository": "https://github.com/hungdevjs/skills.git",
+  "author": "<hungdev.js@gmail.com>",
+  "license": "MIT",
+  "private": true
+}
