@@ -1,11 +1,15 @@
 ---
 name: implementation
-description: Implement a feature through clarified requirements and a pragmatic plan, while maintaining a timestamped process log with decisions, evidence, and results.
+description: MUST use whenever asked to implement, add, modify, or fix code or product behavior. Follow clarify and pragmit, keep a timestamped process log, validate the result, and report the log location.
 ---
 
 # Feature Implementation
 
-Use this skill whenever implementing a feature or other requested product change.
+## Trigger conditions
+
+Load this skill for any task that changes or adds code, configuration, tests, or
+product behavior, including bug fixes and feature implementation. Do not use it
+for code explanations or advice that do not involve making changes.
 
 ## Required skill sequence
 

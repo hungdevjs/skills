@@ -1,13 +1,21 @@
 ---
 name: understanding-check
-description: Before acting on a user's request, restate the intended outcome and scope in your own words, then wait for the user to confirm or correct your understanding.
+description: MUST use before carrying out any non-trivial user request involving an action, recommendation, plan, analysis, or change. Restate the goal and scope in your own words, then wait for confirmation or correction.
 ---
 
 # Understanding Check
 
-Use this skill before carrying out a user request when the user wants to verify
-that you understood it correctly. The purpose is to make your interpretation
-visible before work begins.
+## Trigger conditions
+
+Load and use this skill before responding substantively to any non-trivial
+request that asks you to act, recommend, plan, analyze, or change something.
+This includes coding tasks, file edits, commands, and decisions. Do not wait for
+the user to explicitly request an understanding check.
+
+Do not invoke it for greetings or simple factual questions that require no
+interpretation or action.
+
+The purpose is to make your interpretation visible before work begins.
 
 ## Required behavior
 

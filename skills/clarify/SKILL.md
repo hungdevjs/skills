@@ -1,13 +1,19 @@
 ---
 name: clarify
-description: Clarify a feature or task before implementation by resolving material ambiguities and producing a concise, testable requirements handoff.
+description: MUST use before implementing any feature or requested change. Review context, resolve material requirement ambiguities with focused questions, and produce a concise, testable requirements handoff; do not begin implementation until material questions are resolved.
 ---
 
 # Clarify Requirements
 
-Use this skill before implementing a feature or making a change whose desired
-behavior is not fully specified. The goal is to understand what success means,
-not to design or implement the solution prematurely.
+## Trigger conditions
+
+Load this skill whenever the user asks to implement, add, modify, or fix a
+feature or behavior. Use it even when the request appears clear: inspect context
+and verify whether important requirements are missing. Also use it when a user
+asks to define or refine requirements without asking for implementation.
+
+The goal is to understand what success means, not to design or implement the
+solution prematurely.
 
 ## Process
 

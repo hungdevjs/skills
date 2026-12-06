@@ -1,13 +1,21 @@
 ---
 name: pragmit
-description: Implement changes pragmatically: choose the simplest maintainable solution that meets requirements, avoid unnecessary complexity, and keep delivery small and commit-ready.
+description: MUST use during implementation of code or product changes after requirements are clarified. Choose the simplest maintainable solution that satisfies them, avoid unnecessary complexity, validate proportionally, and keep delivery focused and commit-ready.
 ---
 
 # Pragmatic Implementation
 
-“Pragmit” means **pragmatic + commit**. Use this skill while implementing a
-clarified task. Optimize for a correct, understandable solution that fits the
-project—not novelty, theoretical flexibility, or the fewest lines at any cost.
+“Pragmit” means **pragmatic + commit**.
+
+## Trigger conditions
+
+Load this skill after requirements are clarified and before making code or
+product changes. Use it for feature work, bug fixes, refactors requested by the
+user, and implementation-level configuration or test changes. Do not use it as
+a substitute for clarification or as a reason to expand the requested scope.
+
+Optimize for a correct, understandable solution that fits the project—not
+novelty, theoretical flexibility, or the fewest lines at any cost.
 
 ## Workflow
 
